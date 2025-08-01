@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Coming+Soon&display=swap');
+*{ 
+    box-sizing: border-box;
+    outline: none;
+    
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    background: #c0e3ec;
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.container{
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 20px;
+    background: #e4e9eb;
+    border-radius: 10px;
+    box-shadow: 0 2px 30px rgba(0, 0, 0, 0.5);
+   
+}
+form input,form label,form button{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+form button{
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 30px;
+    
+}
+form button:hover{
+    background-color: #3e8e41;
+    transition: 0.5s;
+}
